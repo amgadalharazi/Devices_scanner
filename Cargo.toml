@@ -1,0 +1,12 @@
+[package]
+name = "Devices_scanner"
+version = "0.1.0"
+edition = "2024"
+
+[package]
+name = "dns_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dns-lookup = "2"
